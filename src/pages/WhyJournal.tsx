@@ -76,7 +76,7 @@ export default function WhyJournal() {
           transition={{ duration: 1.2 }}
           className="relative text-lg md:text-2xl mt-4 text-center max-w-3xl text-white drop-shadow-lg"
         >
-          Discover the benefits of publishing with AD Eduxian Publication. Reach a global audience, gain recognition, and contribute to advancing knowledge.
+          Discover the benefits of publishing with ABHIJYOT INTERNATIONAL JOURNAL Publication. Reach a global audience, gain recognition, and contribute to advancing knowledge.
         </motion.p>
       </section>
 
@@ -154,7 +154,7 @@ export default function WhyJournal() {
         <h2 className="text-3xl md:text-4xl font-bold mb-16 text-gray-800">What Our Authors Say</h2>
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-3">
           {[
-            { name: "Dr. Anjali Sharma", review: "Publishing with AD Eduxian helped my research reach a global audience. Very professional and supportive!" },
+            { name: "Dr. Anjali Sharma", review: "Publishing with ABHIJYOT INTERNATIONAL JOURNAL helped my research reach a global audience. Very professional and supportive!" },
             { name: "Prof. Rohit Verma", review: "The peer-review process was quick, fair, and transparent. Highly recommended for all researchers." },
             { name: "Dr. Priya Nair", review: "Open-access model increased visibility and citations for my work. Excellent editorial support!" },
           ].map((r, i) => (

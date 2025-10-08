@@ -5,11 +5,11 @@ import { ChevronDown, Book, Lightbulb, Globe } from "lucide-react";
 
 const faqs = [
   {
-    question: "📚 What types of publications does AD EDUXIAN offer?",
+    question: "📚 What types of publications does ABHIJYOT JOURNAL offer?",
     answer: (
       <>
         <p className="mb-3">
-          AD EDUXIAN PUBLICATION offers a wide range of academic publications including:
+          AD ABHIJYOT PUBLICATION offers a wide range of academic publications including:
         </p>
         <ul className="list-disc pl-5 space-y-1">
           <li>Peer-reviewed journals in multiple disciplines</li>
@@ -37,7 +37,7 @@ const faqs = [
     ),
   },
   {
-    question: "🌐 Who can publish with AD EDUXIAN?",
+    question: "🌐 Who can publish with AD ABHIJYOT?",
     answer: (
       <>
         <p className="mb-3">

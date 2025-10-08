@@ -13,7 +13,7 @@ interface Section {
 const sections: Section[] = [
   {
     title: "About Our Journal",
-    desc: "AD Eduxian Publication is dedicated to publishing high-quality research across diverse academic disciplines. We aim to foster knowledge exchange globally and provide a platform for scholars to showcase their work.",
+    desc: "ABHIJYOT INTERNATIONAL Publication is dedicated to publishing high-quality research across diverse academic disciplines. We aim to foster knowledge exchange globally and provide a platform for scholars to showcase their work.",
     img: "/i1.jpg",
     extra: "We believe in fostering a collaborative academic environment where scholars can share innovative ideas and gain international recognition.",
     buttons: ["View More", "Explore"],

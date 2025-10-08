@@ -84,7 +84,7 @@ export default function Contact() {
           transition={{ duration: 1 }}
           className="text-4xl md:text-6xl font-medium mb-4"
         >
-          Contact AD EDUXIAN PUBLICATION
+          Contact ABHIJYOT INTERNATIONAL JOURNAL
         </motion.h1>
         <motion.p
           initial={{ opacity: 0, y: 20 }}
@@ -169,7 +169,7 @@ export default function Contact() {
           </div>
           <div>
             <h4 className="font-semibold mb-2">✉️ Email</h4>
-            <p>info@ad-eduxian.com</p>
+            <p>info@abhijyot-international.com</p>
           </div>
         </div>
       </section>
@@ -181,7 +181,7 @@ export default function Contact() {
         </h3>
         <div className="w-full h-96 rounded-2xl overflow-hidden shadow-lg">
           <iframe
-            title="AD EDUXIAN Publication Location"
+            title="ABHIJYOT INTERNATIONAL PUBLICATION Location"
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224345.8397112146!2d77.0688985!3d28.5278946!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce1f02cfd44bb%3A0x5e6f17372f1b4f0!2sDelhi%2C%20India!5e0!3m2!1sen!2sin!4v1695299999999!5m2!1sen!2sin"
             width="100%"
             height="100%"

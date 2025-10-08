@@ -63,7 +63,7 @@ export default function CallForPapers() {
       <div className="text-center mb-12">
         <h3 className="text-4xl font-bold mb-4">📢 Call for Papers</h3>
         <p className="max-w-3xl mx-auto mb-6 text-lg">
-          Volume 06, Issue 09 | Frequency: 12 Issues per year <br />
+          Volume 01, Issue 2 November 2025 | Frequency: 12 Issues per year <br />
           Paper Submission: Throughout the Month | Acceptance Notification: Within 2 days
         </p>
         <a
