@@ -253,7 +253,8 @@ import PublicationCharges from "@/pages/PublicationCharges";
 import ContentPolicy from "@/pages/ContentPolicy";
 import PrivacyPolicy from "@/pages/PrivacyPolicy";
 import SubmitManuscript from "@/pages/SubmitManuscript";
-import Login from "@/pages/login";
+import Login from "@/components/ui/auth/Login";
+import Signup from "@/components/ui/auth/Signup";
 import Contact from "@/pages/Contact";
 import DashboardLayout from "@/pages/admin/DashboardLayout";
 import AdminHome from "@/pages/admin/Home";
@@ -331,6 +332,7 @@ export default function App() {
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/submit-manuscript" element={<SubmitManuscript />} />
             <Route path="/login" element={<Login />} />
+            <Route path="/signup" element={<Signup />} />
             <Route path="/contact" element={<Contact />} />
 
             {/* Article detail page */}

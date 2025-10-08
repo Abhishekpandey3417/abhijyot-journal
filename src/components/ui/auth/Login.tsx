@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import { Mail, Lock } from "lucide-react";
+import { Link } from "react-router-dom";
 
 export default function Login() {
   const [email, setEmail] = useState("");
@@ -20,7 +21,7 @@ export default function Login() {
         <div className="absolute bottom-0 left-1/3 w-96 h-96 bg-[#2c2c50] rounded-full opacity-20 animate-spin-slow"></div>
       </div>
 
-      {/* Greeting / Welcome Section */}
+      {/* Greeting Section */}
       <section className="text-center py-16 px-6 md:px-20 z-10 relative">
         <motion.h1
           initial={{ opacity: 0, y: -30 }}
@@ -51,6 +52,7 @@ export default function Login() {
           <h2 className="text-2xl font-bold text-[#373757] mb-6 text-center">
             Login to Your Account
           </h2>
+
           <form onSubmit={handleSubmit} className="space-y-6">
             {/* Email Input */}
             <div className="relative">
@@ -87,16 +89,19 @@ export default function Login() {
             </button>
           </form>
 
-          {/* Additional Links */}
-          <div className="mt-6 text-center">
-            <a href="/forgot-password" className="text-[#373757] hover:underline">
+          {/* Navigation Links */}
+          <div className="mt-6 text-center space-y-2">
+            <Link to="/forgot-password" className="text-[#373757] hover:underline block">
               Forgot Password?
-            </a>
+            </Link>
+            <Link to="/signup" className="text-[#373757] hover:underline block">
+              Don’t have an account? Sign Up
+            </Link>
           </div>
         </motion.div>
       </section>
 
-      {/* Closing Thank You Section */}
+      {/* Closing Section */}
       <section className="text-center py-12 bg-[#373757] text-white z-10 relative">
         <motion.p
           initial={{ opacity: 0 }}
