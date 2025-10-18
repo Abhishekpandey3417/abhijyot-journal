@@ -5,7 +5,7 @@ import { ChevronDown, Book, Lightbulb, Globe } from "lucide-react";
 
 const faqs = [
   {
-    question: "📚 What types of publications does ABHIJYOT JOURNAL offer?",
+    question: "📚 What types of publications does ABHIJYOT INTERNATIONAL JOURNAL offer?",
     answer: (
       <>
         <p className="mb-3">
@@ -37,7 +37,7 @@ const faqs = [
     ),
   },
   {
-    question: "🌐 Who can publish with AD ABHIJYOT?",
+    question: "🌐 Who can publish with ABHIJYOT International journal?",
     answer: (
       <>
         <p className="mb-3">
@@ -69,7 +69,7 @@ const faqs = [
     ),
   },
   {
-    question: "🌟 How do I stay updated with new publications?",
+    question: "🌟 How do I stay updated with new updations?",
     answer: (
       <>
         <p className="mb-3">

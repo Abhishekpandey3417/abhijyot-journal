@@ -1,4 +1,3 @@
-// src/components/ui/Footer.tsx
 import { motion } from "framer-motion";
 import { Facebook, Instagram, Twitter, Linkedin, ArrowUp } from "lucide-react";
 import { useEffect, useState } from "react";
@@ -30,7 +29,9 @@ export default function Footer() {
         <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-5 gap-10">
           {/* Brand Section */}
           <motion.div variants={fadeUp(0)}>
-            <h2 className="text-2xl font-bold text-white mb-4">ABHIJYOT INTERNATIONAL JOURNAL</h2>
+            <h2 className="text-2xl font-bold text-white mb-4">
+              ABHIJYOT INTERNATIONAL JOURNAL
+            </h2>
             <p className="text-sm leading-relaxed">
               Empowering research, publications, and global academic collaborations
               with trust and excellence.
@@ -59,7 +60,7 @@ export default function Footer() {
             </ul>
           </motion.div>
 
-          {/* Social Media */}
+          {/* Follow Us */}
           <motion.div variants={fadeUp(0.6)}>
             <h3 className="text-lg font-semibold text-white mb-3">Follow Us</h3>
             <div className="flex space-x-4 mb-6">
@@ -117,6 +118,58 @@ export default function Footer() {
           </motion.div>
         </div>
 
+        {/* 🌐 Indexing Partners Section */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="mt-16 mb-10 text-center"
+        >
+          <h3 className="text-xl font-semibold mb-6 text-white">Our Indexing Partners</h3>
+
+          <div className="relative overflow-hidden">
+            {/* Continuous Scrolling Logos */}
+            <motion.div
+              animate={{ x: ["0%", "-50%"] }}
+              transition={{
+                duration: 25,
+                ease: "linear",
+                repeat: Infinity,
+              }}
+              className="flex space-x-12 w-max"
+            >
+              {[
+                "/e8.jpg",
+                "/e7.jpg",
+              ].map((logo, i) => (
+                <img
+                  key={i}
+                  src={logo}
+                  alt="Indexing Partner"
+                  className="h-12 w-auto opacity-90 hover:opacity-100 transition-all"
+                />
+              ))}
+
+              {/* Duplicate logos for seamless loop */}
+              {[
+                "/e1.png",
+                "/e2.jpg",
+                "/e3.jpg",
+                "/e4.jpg",
+                "/e5.jpg",
+                "/e6.jpg",
+              ].map((logo, i) => (
+                <img
+                  key={`dup-${i}`}
+                  src={logo}
+                  alt="Indexing Partner Duplicate"
+                  className="h-12 w-auto opacity-90 hover:opacity-100 transition-all"
+                />
+              ))}
+            </motion.div>
+          </div>
+        </motion.div>
+
         {/* Bottom Bar */}
         <motion.div
           initial={{ opacity: 0 }}
@@ -124,7 +177,7 @@ export default function Footer() {
           transition={{ delay: 1, duration: 0.8 }}
           className="mt-10 border-t border-gray-700 pt-6 text-center text-sm"
         >
-          © {new Date().getFullYear()} ABHIJYOT INTERNATIONAL PUBLICATION. All rights reserved.
+          © {new Date().getFullYear()} ABHIJYOT INTERNATIONAL JOURNAL. All rights reserved.
         </motion.div>
       </motion.footer>
 
