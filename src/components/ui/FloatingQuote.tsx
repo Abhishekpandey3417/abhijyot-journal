@@ -8,17 +8,17 @@ interface Member {
 }
 
 const teamMembers: Member[] = [
-  { name: "Patron Mr. Arun Kumar Pandey", role: "Retired Drafts Man Department of AIHSC & archaeology", image: "/sanjay.jpg" },
-  { name: "Dr. Abhishek Kumar Pandey", role: "Editor-in-Chief", image: "/shalinii.jpg" },
-  { name: "Dr. Sonal Sharma ", role: "Department of Education,Central University of Gujarat", image: "/suman.jpg" },
-  { name: "Dr. Vaibhav Jaiswal", role: "Faculty of Ayurveda and Institute of Medical Science", image: "/rohit.webp" },
-  { name: "Dr. Ramprawesh Singh Gautam", role: "Department of Statistics,University of Delhi", image: "/vikram.jpg" },
-  { name: "Dr. Vikash Kumar Singh", role: "Department of AIHSC & archeology,BHU", image: "/vikram.jpg" },
-  { name: "Dr. Shaybal Chanda", role: "Department of Physical education and Sports science", image: "/vikram.jpg" },
-  { name: "Prof. Bed Raj Acharya", role: "Professor of Mathematics,Nepal University", image: "/vikram.jpg" },
-  { name: "Dr. Shiva Prasad Adhikari", role: "Devision Chief Agriculture Development Bank Kathmandu Nepal", image: "/vikram.jpg" },
-  { name: "Mr. Varun kumar Pandey", role: "Assistant Professor BITE,Babatpur, Varanasi", image: "/vikram.jpg" },
-  { name: "Dr. Anupam Priyadarshi", role: "Department of Mathematics,Institute of Science,BHU", image: "/vikram.jpg" },
+  { name: "Patron Mr. Arun Kumar Pandey", role: "Retired Drafts Man Department of AIHSC & archaeology", image: "/zi1.jpeg" },
+  { name: "Dr. Abhishek Kumar Pandey", role: "Editor-in-Chief", image: "/zi2.jpeg"},
+  { name: "Dr. Sonal Sharma ", role: "Department of Education,Central University of Gujarat", image: "/zi3.jpeg" },
+  { name: "Dr. Vaibhav Jaiswal", role: "Faculty of Ayurveda and Institute of Medical Science", image: "/zi4.jpeg" },
+  { name: "Dr. Ramprawesh Singh Gautam", role: "Department of Statistics,University of Delhi", image: "/zi5.jpeg" },
+  { name: "Dr. Vikash Kumar Singh", role: "Department of AIHSC & archeology,BHU", image: "/zi6.jpeg" },
+  { name: "Dr. Shaybal Chanda", role: "Department of Physical education and Sports science", image: "/zi7.jpeg" },
+  { name: "Prof. Bed Raj Acharya", role: "Professor of Mathematics,Nepal University", image: "/zi8.jpeg" },
+  { name: "Dr. Shiva Prasad Adhikari", role: "Devision Chief Agriculture Development Bank Kathmandu Nepal", image: "/zi9.jpeg" },
+  { name: "Mr. Varun kumar Pandey", role: "Assistant Professor BITE,Babatpur, Varanasi", image: "/zi10.jpeg" },
+  { name: "Dr. Anupam Priyadarshi", role: "Department of Mathematics,Institute of Science,BHU", image: "/zi11.jpeg" },
 ];
 
 export default function TeamCarousel() {

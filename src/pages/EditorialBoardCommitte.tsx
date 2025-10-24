@@ -5,9 +5,9 @@ import { Button } from "@/components/ui/button";
 
 const editorialMembers = [
   { name: "Dr. Anjali Sharma", role: "Editor-in-Chief", image: "/anjali.jpg" },
-  { name: "Prof. Rohit Verma", role: "Associate Editor", image: "/rohit.webp" },
+  { name: "Prof. Rohit Verma", role: "Associate Editor", image: "/zi4.jpeg" },
   { name: "Dr. Priya Nair", role: "Senior Editor", image: "/priya.jpg" },
-  { name: "Dr. Sanjay Gupta", role: "Editorial Board Member", image: "/sanjay.jpg" },
+  { name: "Dr. Sanjay Gupta", role: "Editorial Board Member", image: "/zi7.jpeg" },
   { name: "Dr. Meera Kapoor", role: "Editorial Board Member", image: "/meera.jpg" },
 ];
 

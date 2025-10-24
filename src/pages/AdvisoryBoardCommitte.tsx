@@ -6,7 +6,7 @@ import { Star, Shield, Truck, RefreshCcw } from "lucide-react";
 const advisoryMembers = [
   { name: "Dr. Kavita Singh", role: "Chairperson", image: "/kavita.png" },
   { name: "Prof. Arjun Mehta", role: "Senior Advisor", image: "/arjun.jpg" },
-  { name: "Dr. Suman Rao", role: "Advisor", image:"/suman.jpg" },
+  { name: "Dr. Suman Rao", role: "Advisor", image:"/zi3.jpeg" },
   { name: "Dr. Amit Khanna", role: "Advisor", image: "/amit.png" },
   { name: "Dr. Neha Bansal", role: "Advisor", image: "/neha.jpg" },
 ];

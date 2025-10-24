@@ -104,7 +104,7 @@ export default function Footer() {
                 whileFocus={{ scale: 1.05 }}
                 type="email"
                 placeholder="Enter your email"
-                className="flex-1 px-3 py-2 rounded-md text-gray-900 focus:outline-none"
+                className="flex-1 px-3 py-2 rounded-md text-white focus:outline-none"
               />
               <motion.button
                 whileHover={{ scale: 1.05 }}
@@ -177,7 +177,7 @@ export default function Footer() {
           transition={{ delay: 1, duration: 0.8 }}
           className="mt-10 border-t border-gray-700 pt-6 text-center text-sm"
         >
-          © {new Date().getFullYear()} ABHIJYOT INTERNATIONAL JOURNAL. All rights reserved.
+          © {new Date().getFullYear()} AD EDUXIAN PUBLICATION. All rights reserved.
         </motion.div>
       </motion.footer>
 

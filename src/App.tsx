@@ -2,6 +2,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "@/components/ui/Navbar";
 import FloatingQuote from "@/components/ui/FloatingQuote";
+import CurrentIssuesPages from "@/components/ui/CurrentIssuesPages";
 import HeroSection from "@/sections/Herosection";
 import CallForPapers from "@/components/ui/CallForPapers";
 import UpcomingEvents from "@/components/ui/UpcomingSeminar";
@@ -44,7 +45,7 @@ export default function App() {
       issue: "Vol. 10, Issue 2",
       date: "October 2025",
       certificateId: "AJT-2025-001",
-      logoUrl: "/logos/s4.jpg",
+      logoUrl: "/logos/tt4.jpeg",
     },
     {
       authorName: "Prof. Jane Doe",
@@ -52,7 +53,7 @@ export default function App() {
       issue: "Vol. 10, Issue 3",
       date: "October 2025",
       certificateId: "AJT-2025-002",
-      logoUrl: "/logos/s1.jpg",
+      logoUrl: "/logos/tt2.jpeg",
     },
     {
       authorName: "Dr. John Smith",
@@ -60,7 +61,7 @@ export default function App() {
       issue: "Vol. 10, Issue 4",
       date: "October 2025",
       certificateId: "AJT-2025-003",
-      logoUrl: "/logos/s3.jpeg",
+      logoUrl: "/logos/tt1.jpeg",
     },
   ];
 
@@ -77,6 +78,7 @@ export default function App() {
                 <>
                   <HeroSection />
                   <FloatingQuote />
+                  <CurrentIssuesPages />
                   <CallForPapers />
                   <UpcomingEvents />
                   <Certificate certificates={certificateData} />

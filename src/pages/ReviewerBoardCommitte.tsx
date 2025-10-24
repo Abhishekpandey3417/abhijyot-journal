@@ -3,9 +3,9 @@ import { Star, Shield, Truck, RefreshCcw } from "lucide-react";
 
 // Reviewer board members with local images
 const reviewerMembers = [
-  { name: "Dr. Ramesh Iyer", role: "Chief Reviewer", image: "/ramesh.webp" },
-  { name: "Dr. Shalini Gupta", role: "Senior Reviewer", image: "/shalinii.jpg" },
-  { name: "Prof. Vikram Desai", role: "Reviewer", image: "/vikram.jpg" },
+  { name: "Dr. Ramesh Iyer", role: "Chief Reviewer", image: "/amit.png" },
+  { name: "Dr. Shalini Gupta", role: "Senior Reviewer", image: "/anjali.jpg" },
+  { name: "Prof. Vikram Desai", role: "Reviewer", image: "/zi10.jpeg" },
   { name: "Dr. Ananya Rao", role: "Reviewer", image: "/ananya.jpg" },
   { name: "Dr. Karan Mehta", role: "Reviewer", image: "/karan.webp" },
 ];

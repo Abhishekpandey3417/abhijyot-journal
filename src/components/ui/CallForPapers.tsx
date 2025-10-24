@@ -59,8 +59,43 @@ const additionalContents = [
 
 export default function CallForPapers() {
   return (
-    <section className="bg-[#373757] text-white py-12 px-6">
-      <div className="text-center mb-12">
+    <section className="bg-[#373757] text-white py-12 px-6 relative overflow-hidden">
+      {/* 🔹 Floating Text (Single-Line Classic Marquee) */}
+      <div className="absolute top-4 left-0 w-full overflow-hidden">
+        <div className="animate-marquee text-lg font-semibold text-yellow-300 whitespace-nowrap">
+          Call for Paper - Volume-2, Issue-3, October–December 2025 |{" "}
+          <a
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline hover:text-white"
+          >
+            To Submit Your Paper Online Click Here
+          </a>
+        </div>
+
+        <style>{`
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .animate-marquee {
+      display: inline-block;
+      animation: marquee 20s linear infinite;
+      will-change: transform;
+      transform: translateZ(0);
+    }
+
+    /* Optional: Pause on hover */
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+  `}</style>
+      </div>
+
+      {/* Heading Section */}
+      <div className="text-center mb-12 mt-10">
         <h3 className="text-4xl font-bold mb-4">📢 Call for Papers</h3>
         <p className="max-w-3xl mx-auto mb-6 text-lg">
           Volume 01, Issue 2 November 2025 | Frequency: 12 Issues per year <br />
